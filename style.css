@@ -94,3 +94,13 @@ footer{border-top:1px solid #ffffff14;padding:19px 0;background:#0a0e1b}
 
 .credits{display:flex;justify-content:center;align-items:center;gap:12px 36px;flex-wrap:wrap;padding:24px 16px 8px;margin-top:16px;border-top:1px solid #ffffff16;font-family:var(--heading);font-size:clamp(26px,5vw,64px);font-weight:800;line-height:1.2;letter-spacing:-.04em;text-align:center;color:var(--accent);text-shadow:0 3px 0 #56771c,0 8px 18px #a4e23c30}.credits span{display:block}
 
+.welcome-credits{width:min(520px,calc(100% - 32px));max-height:calc(100% - 32px);overflow:auto;padding:0;border:1px solid #405171;border-radius:22px;background:linear-gradient(145deg,#202d48,#12192b);color:var(--text);box-shadow:0 18px 70px #0009}
+.welcome-credits::backdrop{background:#060a16b8;backdrop-filter:blur(5px)}
+.welcome-content{padding:clamp(22px,4vw,36px)}
+.welcome-content h2{color:var(--accent);font-size:clamp(28px,5vw,42px);margin-bottom:18px}
+.welcome-source{padding:13px 0;border-top:1px solid #ffffff20}
+.welcome-source strong{display:block;font-family:var(--heading);font-size:clamp(22px,4vw,30px)}
+.welcome-source a{display:block;color:var(--muted);font-size:14px;overflow-wrap:anywhere;text-decoration:underline;text-underline-offset:3px}
+.welcome-source a:hover{color:var(--accent)}
+.welcome-content form{display:flex;justify-content:flex-end;margin-top:16px}
+.welcome-close{background:var(--accent);border:0;border-radius:10px;padding:9px 24px;color:#15200b;font-weight:700}

@@ -25,3 +25,7 @@ function addDepth(element, strength) {
 }
 cards.forEach(card => addDepth(card, 8));
 addDepth(document.querySelector('.hero-art'), 18);
+const welcomeCredits = document.querySelector('#welcome-credits');
+if (welcomeCredits && typeof welcomeCredits.showModal === 'function') {
+  welcomeCredits.showModal();
+}
