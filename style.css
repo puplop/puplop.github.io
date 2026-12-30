@@ -91,3 +91,6 @@ footer{border-top:1px solid #ffffff14;padding:19px 0;background:#0a0e1b}
 .skill-card:hover .card-image:after{background:radial-gradient(ellipse at var(--mx,50%) var(--my,50%),#ffffff25,transparent 55%),linear-gradient(0deg,#0b102333,transparent 45%)}
 .hero-art:hover .art-ring{border-color:#a5bfff66}
 .art-ring{transition:border-color .25s}
+
+.credits{display:flex;justify-content:center;align-items:center;gap:12px 36px;flex-wrap:wrap;padding:24px 16px 8px;margin-top:16px;border-top:1px solid #ffffff16;font-family:var(--heading);font-size:clamp(26px,5vw,64px);font-weight:800;line-height:1.2;letter-spacing:-.04em;text-align:center;color:var(--accent);text-shadow:0 3px 0 #56771c,0 8px 18px #a4e23c30}.credits span{display:block}
+
