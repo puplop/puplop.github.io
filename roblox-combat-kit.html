@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="th"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>roblox-combat-kit — puplop</title><meta name="description" content="ดาวน์โหลด roblox-combat-kit พร้อมคู่มือติดตั้งใน Roblox Studio และปุ่มคัดลอกพรอมป์">
+<meta property="og:title" content="roblox-combat-kit — puplop"><meta property="og:description" content="สกิลระบบต่อสู้สำหรับ Roblox Studio พร้อมคู่มือติดตั้ง">
+<link rel="icon" href="logo.svg" type="image/svg+xml"><link rel="stylesheet" href="style.css"><script defer src="copy-guide.js"></script></head>
+<body><header><div class="nav wrap"><a class="brand" href="index.html"><img src="logo.svg" alt="" width="40" height="40">puplop<span>.</span></a><a class="navbtn" href="index.html#library">กลับคลังสกิล ↗</a></div></header>
+<main class="wrap detail"><a class="backlink" href="index.html#library">← คลังสกิล</a>
+<article class="guide"><img class="combat-preview" src="roblox-combat-preview.png" alt="ภาพตัวอย่างระบบต่อสู้ใน Roblox Studio">
+<div class="kicker">SKILL / CODING</div><h1>roblox-combat-kit</h1><p>สกิลระบบต่อสู้สำหรับ Roblox Studio</p>
+<a class="primary" href="downloads/roblox-combat-kit.zip" download>ดาวน์โหลด ZIP ↓</a>
+<h2>ติดตั้งด้วย prompt เดียว</h2>
+<ol class="steps"><li><strong>เปิดเกมใน Roblox Studio</strong><p>เปิดหน้าต่างเดียว แล้วไปที่ Assistant &gt; ... &gt; Manage MCP Servers เปิด Enable Studio as MCP server</p></li>
+<li><strong>แตก zip แล้วลากโฟลเดอร์ใส่แชท AI</strong><p>ใช้ AI ที่ทำงานบนคอมได้ เช่น Claude Code หรือ Codex และต้องมี Python</p></li>
+<li><strong>ก๊อป prompt นี้ไปวาง</strong><p>หากต้องการลานประลองด้วย เปลี่ยน “ใช้แมพเดิมของผม” เป็น “เอาลานประลองมาด้วย”</p></li></ol>
+<h3>prompt ติดตั้ง</h3>
+<div class="command"><code id="ai-prompt">อ่านสกิล roblox-combat-kit แล้วติดตั้งระบบต่อสู้นี้ในเกมที่ผมเปิดอยู่ ใช้แมพเดิมของผม เสร็จแล้วเทสให้ด้วย</code><button type="button" data-copy="ai-prompt">คัดลอก</button></div>
+<h2>ไม่ใช้ AI ใส่เองก็ได้</h2>
+<ol class="steps"><li>ลาก CombatKit.rbxm ใส่หน้าต่าง Studio</li><li>เปิด View &gt; Command Bar วางบรรทัดนี้แล้วกด Enter</li></ol>
+<div class="command"><code id="manual-command">require(workspace.CombatKitSetup.Install)({ Map = false })</code><button type="button" data-copy="manual-command">คัดลอก</button></div>
+<p role="status" id="copy-status"></p></article></main>
+<footer><div class="wrap foot"><a class="brand" href="index.html"><img src="logo.svg" alt="" width="32" height="32">puplop<span>.</span></a><span>AI Skills &amp; Prompt Library</span></div></footer></body></html>

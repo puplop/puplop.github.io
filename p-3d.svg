@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360">
+<defs>
+<linearGradient id="face" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f2ffac"/><stop offset=".42" stop-color="#d1ff57"/><stop offset="1" stop-color="#87c523"/></linearGradient>
+<linearGradient id="side" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#8cc126"/><stop offset="1" stop-color="#36580a"/></linearGradient>
+<linearGradient id="tile" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#374967"/><stop offset=".48" stop-color="#18243b"/><stop offset="1" stop-color="#101728"/></linearGradient>
+<path id="p" fill-rule="evenodd" d="M105 260V96h85c50 0 77 27 77 70s-29 69-79 69h-32v25zm51-71h32c18 0 27-8 27-23s-9-24-27-24h-32z"/>
+</defs>
+<g transform="translate(180 180) rotate(-12) skewY(5) translate(-180 -180)">
+<rect x="29" y="48" width="304" height="302" rx="68" fill="#080d19" stroke="#283553" stroke-width="2"/>
+<rect x="27" y="39" width="304" height="302" rx="68" fill="#111a2c" stroke="#354563" stroke-width="2"/>
+<rect x="25" y="29" width="304" height="302" rx="68" fill="url(#tile)" stroke="#61718b" stroke-width="2"/>
+<path d="M48 91Q49 51 92 49h151" fill="none" stroke="#92a5c1" stroke-opacity=".35" stroke-width="2"/>
+<g transform="translate(10 14)" fill="#355608"><use href="#p"/></g>
+<g transform="translate(7 10)" fill="url(#side)"><use href="#p"/></g>
+<g transform="translate(3 5)" fill="#80ad22"><use href="#p"/></g>
+<use href="#p" fill="url(#face)" stroke="#e8ff9a" stroke-width="1.5"/>
+<path d="M62 76h22v4H66v18h-4z" fill="#b8e84e"/>
+</g></svg>
