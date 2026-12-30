@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://puplop.github.io/sitemap.xml
